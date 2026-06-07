@@ -1,4 +1,4 @@
-import { Nijipe } from '@nijipe/sdk';
+import { Nijipe } from '@nijipe/node';
 
 if (!process.env.NIJIPE_API_KEY) {
   throw new Error("Missing NIJIPE_API_KEY");
